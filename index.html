@@ -678,6 +678,11 @@ main > section,#epilogo{padding:64px 22px!important}
 .sub-ttl,.dc-main{font-family:'Bodoni Moda',serif!important;font-style:italic!important;font-weight:400!important;letter-spacing:.01em!important;color:#3E3D39!important;text-transform:none!important}
 .dc-main{font-size:clamp(26px,7vw,32px)!important}
 .sub-ttl{font-size:clamp(22px,6vw,26px)!important}
+/* hospedaje: una sola ilustración bordada como portada (pedido de la clienta) */
+.hotel-ilus{display:block;width:min(320px,86%);height:auto;margin:16px auto 18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
+.hosp-photo{display:none!important}
+.hosp-slide{padding-top:18px!important}
+.hosp-arrow{top:50%!important}
 </style>
 </head>
 <body class="locked">
@@ -812,6 +817,7 @@ main > section,#epilogo{padding:64px 22px!important}
   <div class="t-rule"></div>
   <p class="caps">Dónde quedarse</p>
   <p class="it">Si vienes de fuera, estas opciones están a pocos minutos de Finca Bella Mar.</p>
+  <img class="hotel-ilus" src="bordado/hotel.webp" alt="Ilustración bordada de un hotel" width="640" height="592">
   <div class="seg" id="seg">
     <span class="seg-pill" id="segPill"></span>
     <button type="button" class="on" data-v="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Lista</button>
